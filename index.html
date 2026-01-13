@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acarreos y Mudanzas - Duitama</title>
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <div class="logo">
+                    <img style="width: 100%;" src="./src/flecha.png" alt="Logo de Acarreos y Mudanzas">
+                </div>
+                <h1>ACARREOS Y MUDANZAS</h1>
+            </div>
+            <div class="contact-wrapper">
+                <button class="contact-btn">Contactar</button>
+
+                <div class="contact-options">
+                    <a href="https://wa.me/573223392318" target="_blank">
+                        WhatsApp
+                    </a>
+                    <a href="tel:+573223392318">
+                        Llamar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2>Transporte Profesional y Confiable</h2>
+                <p>Servicio de mudanzas y acarreos en Duitama y sus alrededores. Seguridad, eficiencia y precios justos.
+                </p>
+            </div>
+
+            <div class="model-container">
+                <model-viewer src="./src/object_0.glb" alt="Camión de mudanzas 3D" auto-rotate camera-controls
+                    shadow-intensity="1" touch-action="pan-y" exposure="1" shadow-softness="0.5" ar
+                    ar-modes="webxr scene-viewer quick-look">
+                </model-viewer>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar">
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number">2</div>
+                <div class="stat-label">Toneladas</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Disponibilidad</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Seguro</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="carousel-section">
+        <div class="container">
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel-track">
+                        <div class="carousel-slide active">
+                            <img src="./src/1000081253.jpg" alt="Servicio de mudanzas">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="./src/back_truck.jpeg" alt="Camión de transporte">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&h=600&fit=crop"
+                                alt="Equipo profesional">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&h=600&fit=crop"
+                                alt="Servicio de carga">
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn carousel-prev" aria-label="Anterior">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18l-6-6 6-6" />
+                    </svg>
+                </button>
+                <button class="carousel-btn carousel-next" aria-label="Siguiente">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6" />
+                    </svg>
+                </button>
+
+                <div class="carousel-dots"></div>
+
+                <div class="carousel-counter">
+                    <span class="counter-current">1</span> / <span class="counter-total">4</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <h2 class="section-title">Servicios</h2>
+            <div class="services-tabs">
+                <div class="tab-item">
+                    <button class="tab-header">
+                        <span class="tab-title">Mudanzas Residenciales</span>
+                        <span class="tab-icon">+</span>
+                    </button>
+                    <div class="tab-content">
+                        <p>Traslado completo de viviendas, apartamentos y casas con manejo profesional de todos sus
+                            enseres. Nos encargamos de empacar, transportar y desempacar con el máximo cuidado.</p>
+                    </div>
+                </div>
+
+                <div class="tab-item">
+                    <button class="tab-header">
+                        <span class="tab-title">Mudanzas Comerciales</span>
+                        <span class="tab-icon">+</span>
+                    </button>
+                    <div class="tab-content">
+                        <p>Reubicación de oficinas, locales comerciales y negocios con mínima interrupción operativa.
+                            Planificación estratégica para garantizar continuidad en sus operaciones.</p>
+                    </div>
+                </div>
+
+                <div class="tab-item">
+                    <button class="tab-header">
+                        <span class="tab-title">Acarreo de Mercancía</span>
+                        <span class="tab-icon">+</span>
+                    </button>
+                    <div class="tab-content">
+                        <p>Transporte seguro de productos, materiales y mercancías para empresas y particulares. Manejo
+                            especializado según el tipo de carga.</p>
+                    </div>
+                </div>
+
+                <div class="tab-item">
+                    <button class="tab-header">
+                        <span class="tab-title">Transporte de Muebles</span>
+                        <span class="tab-icon">+</span>
+                    </button>
+                    <div class="tab-content">
+                        <p>Servicio especializado en el traslado individual de muebles y artículos de gran tamaño.
+                            Protección adecuada para evitar daños durante el transporte.</p>
+                    </div>
+                </div>
+
+                <div class="tab-item">
+                    <button class="tab-header">
+                        <span class="tab-title">Materiales de Construcción</span>
+                        <span class="tab-icon">+</span>
+                    </button>
+                    <div class="tab-content">
+                        <p>Acarreo de materiales para proyectos de construcción, reformas y remodelaciones. Transporte
+                            de cemento, ladrillos, arena, grava y demás materiales.</p>
+                    </div>
+                </div>
+
+                <div class="tab-item">
+                    <button class="tab-header">
+                        <span class="tab-title">Transporte Rural</span>
+                        <span class="tab-icon">+</span>
+                    </button>
+                    <div class="tab-content">
+                        <p>Cobertura en zonas rurales y veredas con acceso a cualquier ubicación requerida. Experiencia
+                            en terrenos difíciles y caminos rurales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="info-section">
+        <div class="container">
+            <h2 class="section-title">Características</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Capacidad</h3>
+                    <p>Camión equipado con capacidad de carga de hasta <span class="info-highlight">2 toneladas</span>,
+                        ideal para mudanzas completas y transporte de mercancía de gran volumen.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Cobertura</h3>
+                    <p>Servicio en <span class="info-highlight">Duitama y zonas aledañas</span>, incluyendo transporte
+                        local urbano y rural. Llegamos donde lo necesites.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Seguridad</h3>
+                    <p>Manejo <span class="info-highlight">profesional y responsable</span> de todos tus bienes. Cuidado
+                        especial con artículos frágiles y objetos de valor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container-footer">
+            <h2 class="section-title" style="color: white;">Contacto</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <div class="contact-label">Teléfono</div>
+                    <div class="contact-value">
+                        <a href="tel:+573223392318">(+57) 322 339 2318</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-label">Email</div>
+                    <div class="contact-value">
+                        <a href="mailto:acarreos@github.com">acarreos@github.com</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-label">Ubicación</div>
+                    <div class="contact-value">
+                        Duitama - Boyacá<br>
+                        <span style="font-size: 1rem; color: rgba(255,255,255,0.8);">Urbano y Rural</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Acarreos y Mudanzas Duitama.</p>
+        </div>
+    </footer>
+</body>
+<script src="./index.js"></script>
+
+</html>
